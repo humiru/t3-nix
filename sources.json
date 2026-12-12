@@ -1,12 +1,12 @@
 {
-  "version": "0.1.15",
+  "version": "0.1.16",
   "server": {
-    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-linux-x64.tar.gz",
-    "hash": "sha256-6oCRPN+2yCNhTKwRDchrMtx6n7M2nO2s6gKe8IQU56Q="
+    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/t3-0.1.16-linux-x64.tar.gz",
+    "hash": "sha256-8bp+86ZAEmz9/9Mo4t28PWNKolEYmInxCyJCpIHUE8o="
   },
   "desktop": {
-    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-x86_64.AppImage",
-    "hash": "sha512-6Gv7wDzASME0B9LAweTkbZ9zPRFJkzKkZFrjeLNu5QQwfX4pJ66PBaKyN0qN8I9Br0QVBCSiDbHeyh0XQOVESw=="
+    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.16/T3-Code-x86_64.AppImage",
+    "hash": "sha512-gyQRzhK5PO/+fv9soHSBcvxRDWTAdbylo1S37gNKmKX9qQhlfC7lTUNUABCDJ3tTIobnDgVrklILuO1Aq4r09Q=="
   },
   "browser": {
     "version": "158.0.8127.88",
