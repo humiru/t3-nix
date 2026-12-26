@@ -1,16 +1,16 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "server": {
-    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/t3-0.1.17-linux-x64.tar.gz",
-    "hash": "sha256-v09ftCfMxE2YD2eIQlL+vI809ZAqwHc0wcrCsrM/My4="
+    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/t3-0.1.18-linux-x64.tar.gz",
+    "hash": "sha256-8OEXyh/ZMZphYdtDL5nbf1HvJtWeHv213TAB6rl/dbI="
   },
   "desktop": {
-    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-x86_64.AppImage",
-    "hash": "sha512-ugcb7bElWTodX7P4s4elkIsWCQxPMyyjywhSlPjKJKv9YSUqpPTWBIx4PWNJLNqzcad6Jl21/kGPfzTyQKABQQ=="
+    "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.18/T3-Code-x86_64.AppImage",
+    "hash": "sha512-OLr02+QfDqJSlPuqfU4MSW9+ORW86q02IsRk0eY0iIYzctLyk2Na5tT+HkB5pg2ZW6hT+WmPsXXdn3UDz0Pwdg=="
   },
   "browser": {
-    "version": "158.0.8127.88",
-    "url": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.88/linux64/chrome-headless-shell-linux64.zip",
-    "hash": "sha256-Y0ATM8xYdkW/rup/DJCVizJ9JJJR4jlUpH8wESyiPVs="
+    "version": "159.0.8154.112",
+    "url": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-headless-shell-linux64.zip",
+    "hash": "sha256-aY4YLU4RREdqduFFMFenzYtKVTInD/iBOULfYgsCqAI="
   }
 }
